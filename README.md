@@ -8,15 +8,15 @@ Informática para bares y locales de hostelería. Empresa y datos ficticios (ASI
 
 | Bloque | Responsable |
 |---|---|
-| A. Empresa y figuras | Pendiente |
-| B. Registro y datos | Pendiente |
-| C. Aviso legal | Pendiente |
-| D. Privacidad | Pendiente |
-| E. Cookies | Pendiente |
-| F. Formulario | Pendiente |
-| G. Derechos | Pendiente |
-| H. Seguridad | Pendiente |
-| I. Autoauditoría | Pendiente |
+| A. Empresa y figuras | Nerea Jiménez |
+| B. Registro y datos | Nerea Jiménez |
+| C. Aviso legal | Nerea Jiménez |
+| D. Privacidad | Diego Collado |
+| E. Cookies | Diego Collado |
+| F. Formulario | Bosco Pérez |
+| G. Derechos | Bosco Pérez |
+| H. Seguridad | Héctor Morán |
+| I. Autoauditoría | Bosco Pérez |
 
 Integrantes: Diego Collado, Nerea Jiménez, Bosco Pérez y Héctor Morán.
 
