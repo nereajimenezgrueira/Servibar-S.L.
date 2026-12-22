@@ -1,0 +1,13 @@
+id,nombre,establecimiento,nif,email,telefono,servicio
+1,Carlos Mendoza,Bar El Puerto,B00000001,cliente01@servibar.test,900000001,Redes y Wi-Fi
+2,Ana Ruiz,Coctelería La Ola,B00000002,cliente02@servibar.test,900000002,TPV y software
+3,Luis Ortega,Café Cantábrico,B00000003,cliente03@servibar.test,900000003,Soporte técnico
+4,Marta Saiz,Taberna del Muelle,B00000004,cliente04@servibar.test,900000004,Redes y Wi-Fi
+5,Pablo Cobo,Bar La Plaza,B00000005,cliente05@servibar.test,900000005,TPV y software
+6,Elena Pardo,Pub Faro,B00000006,cliente06@servibar.test,900000006,Soporte técnico
+7,Javier Lanza,Mesón El Roble,B00000007,cliente07@servibar.test,900000007,Redes y Wi-Fi
+8,Sara Ceballos,Café Bahía,B00000008,cliente08@servibar.test,900000008,TPV y software
+9,Diego Rivas,Bar Sardinero,B00000009,cliente09@servibar.test,900000009,Soporte técnico
+10,Nuria Peña,Coctelería Brisa,B00000010,cliente10@servibar.test,900000010,Redes y Wi-Fi
+11,Raúl Gómez,Bodega Norte,B00000011,cliente11@servibar.test,900000011,TPV y software
+12,Irene Solana,Bar La Lonja,B00000012,cliente12@servibar.test,900000012,Soporte técnico

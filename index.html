@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informática para hostelería · Servibar</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html"><i></i>Servibar</a>
+<nav aria-label="Principal"><a href="index.html#servicios">Servicios</a><a href="index.html#contacto">Contacto</a><a href="privacidad.html">Privacidad</a></nav></div></header>
+<main>
+<section class="hero band"><div class="wrap"><div>
+<h1>Tu bar, siempre conectado</h1><p>Informática para bares, coctelerías y locales de hostelería de Cantabria: TPV, redes Wi-Fi y soporte técnico.</p>
+<div class="cta"><a class="btn" href="#contacto">Pedir presupuesto</a></div><p class="sample">Empresa y datos ficticios: proyecto de clase.</p></div><svg viewBox="0 0 460 340" role="img" aria-label="Terminal TPV de un bar conectado por Wi-Fi">
+<rect x="70" y="70" width="290" height="190" rx="16" fill="#0f2a37"/><rect x="88" y="88" width="254" height="154" rx="6" fill="#1f8a86"/>
+<g fill="#f3f0e8"><rect x="104" y="104" width="64" height="52" rx="6"/><rect x="180" y="104" width="64" height="52" rx="6"/><rect x="104" y="170" width="64" height="52" rx="6"/><rect x="180" y="170" width="64" height="52" rx="6"/></g>
+<rect x="260" y="104" width="66" height="118" rx="6" fill="#ffab3d"/><path d="M185 260h60l18 44h-96z" fill="#45616c"/><rect x="130" y="302" width="170" height="14" rx="7" fill="#0f2a37"/>
+<g fill="none" stroke="#ffab3d" stroke-width="10" stroke-linecap="round"><path d="M352 52q30-28 60 0"/><path d="M366 68q16-15 32 0"/></g><circle cx="382" cy="83" r="7" fill="#ffab3d"/></svg></div></section>
+<section class="svc band" id="servicios"><div class="wrap"><h2>Lo que hacemos por tu local</h2><div class="grid"><article><b>TPV</b><h3>TPV y software</h3><p>Soporte para que tu caja y tus comandas no se paren en plena hora punta.</p></article><article><b>Wi-Fi</b><h3>Redes y Wi-Fi</h3><p>Instalación y mantenimiento de la red de tu local.</p></article><article><b>IT</b><h3>Soporte técnico</h3><p>Gestión de incidencias y mantenimiento mensual para bares y coctelerías.</p></article></div></div></section>
+<section class="contact band" id="contacto"><div class="wrap"><div><h2>Pide presupuesto sin compromiso</h2><p>Cuéntanos cómo es tu local y qué necesitas. También puedes escribir a servibar@gmail.com.</p></div>
+<form id="form-contacto" novalidate>
+<label>Nombre*<input name="nombre" maxlength="100" required></label>
+<label>Correo electrónico*<input type="email" name="email" maxlength="150" required></label>
+<label>Teléfono (opcional)<input type="tel" name="telefono" maxlength="20"></label>
+<label>Establecimiento (opcional)<input name="establecimiento" maxlength="120"></label>
+<label>Tipo de servicio (opcional)<select name="tipo_servicio"><option value="">Seleccionar</option><option>Soporte técnico</option><option>Redes y Wi-Fi</option><option>TPV y software</option><option>Otro</option></select></label>
+<label>Mensaje*<textarea name="mensaje" required></textarea></label>
+<div class="layer"><table><tr><th scope="row">Responsable</th><td>Servibar Soluciones Informáticas, S. L. (NIF B39123987)</td></tr><tr><th scope="row">Finalidad</th><td>Responder a tu consulta y prepararte un presupuesto</td></tr><tr><th scope="row">Legitimación</th><td>Tu consentimiento (art. 6.1.a RGPD)</td></tr><tr><th scope="row">Destinatarios</th><td>No se ceden datos salvo obligación legal. Encargado: AWS (alojamiento, RDS y correo SES, Irlanda)</td></tr><tr><th scope="row">Derechos</th><td>Acceso, rectificación, supresión, limitación, oposición, portabilidad y retirada del consentimiento en privacidad@servibar.test</td></tr><tr><th scope="row">Más información</th><td><a href="privacidad.html">Política de privacidad</a></td></tr></table></div>
+<label class="check"><input type="checkbox" name="acepta_privacidad"> He leído la política de privacidad y consiento que Servibar trate mis datos para atender mi consulta.*</label>
+<label class="check"><input type="checkbox" name="acepta_comercial"> Quiero recibir novedades y ofertas de Servibar por correo (opcional).</label>
+<div class="msg" role="status" hidden></div><div><button type="submit">Enviar</button></div></form></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><p style="color:#f3f0e8;font-weight:600">Servibar Soluciones Informáticas, S. L.</p><p>Calle del Muelle, 12, 2.º B, 39001 Santander (Cantabria) · NIF B39123987</p><p>Empresa ficticia · proyecto de clase</p></div>
+<nav aria-label="Información legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a><button type="button" class="link" id="footer-config-cookies">Configurar cookies</button></nav>
+</div></footer>
+<div class="banner" id="banner" role="region" aria-label="Aviso de cookies" hidden><div class="wrap">
+<div><h2>Cookies en Servibar</h2><p>Usamos cookies técnicas necesarias y, solo si las aceptas, cookies analíticas propias (Matomo) para medir las visitas. <a href="cookies.html">Política de cookies</a>.</p></div>
+<div class="btns"><button type="button" class="btn-cookie" id="aceptar">Aceptar todas</button><button type="button" class="btn-cookie" id="rechazar">Rechazar todas</button><button type="button" class="btn-cookie" id="configurar">Configurar</button></div>
+</div></div>
+<dialog id="modal" aria-labelledby="modal-t"><form method="dialog">
+<h2 id="modal-t">Configurar cookies</h2>
+<div class="opt"><label for="chk-tecnicas">Técnicas</label><p>Sesión, seguridad y recuerdo de tu elección. Siempre activas.</p><input type="checkbox" id="chk-tecnicas" checked disabled></div>
+<div class="opt"><label for="chk-analiticas">Analíticas</label><p>Miden el uso de la web. Desactivadas salvo que las actives.</p><input type="checkbox" id="chk-analiticas"></div>
+<div class="btns"><button type="button" id="guardar">Guardar elección</button></div>
+</form></dialog>
+<script src="js/consentimiento.js"></script>
+<script src="js/formulario.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de cookies · Servibar</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html"><i></i>Servibar</a>
+<nav aria-label="Principal"><a href="index.html#servicios">Servicios</a><a href="index.html#contacto">Contacto</a><a href="privacidad.html">Privacidad</a></nav></div></header>
+<main>
+<section class="band"><article class="legal"><a class="back" href="index.html">← Volver al inicio</a><h1>Política de cookies</h1><p class="meta">Última actualización: 22 de diciembre de 2026.</p>
+<p>Las cookies son pequeños archivos que la web guarda en tu navegador. No usamos cookies publicitarias ni de terceros.</p>
+<div class="tbl"><table><thead><tr><th>Cookie</th><th>Tipo</th><th>Finalidad</th><th>Duración</th><th>Consentimiento</th></tr></thead><tbody><tr><td>servibar_session</td><td>Técnica</td><td>Mantener la sesión del área de clientes</td><td>Sesión</td><td>No</td></tr><tr><td>csrf_token</td><td>Técnica</td><td>Proteger formularios</td><td>Sesión</td><td>No</td></tr><tr><td>servibar_cookies</td><td>Técnica</td><td>Recordar tu elección</td><td>12 meses</td><td>No</td></tr><tr><td>_pk_id.1.servibar</td><td>Analítica (Matomo propio)</td><td>Distinguir visitantes</td><td>13 meses</td><td>Sí</td></tr><tr><td>_pk_ses.1.servibar</td><td>Analítica (Matomo propio)</td><td>Identificar la visita</td><td>30 minutos</td><td>Sí</td></tr></tbody></table></div>
+<p class="sample">Esta versión es estática: las cookies de sesión y CSRF corresponden al área de clientes y la analítica es simulada.</p>
+<h2>Cambiar tu elección</h2><p>Pulsa «Configurar cookies» en el pie de página o bórralas desde los ajustes del navegador.</p>
+</article></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><p style="color:#f3f0e8;font-weight:600">Servibar Soluciones Informáticas, S. L.</p><p>Calle del Muelle, 12, 2.º B, 39001 Santander (Cantabria) · NIF B39123987</p><p>Empresa ficticia · proyecto de clase</p></div>
+<nav aria-label="Información legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a><button type="button" class="link" id="footer-config-cookies">Configurar cookies</button></nav>
+</div></footer>
+<div class="banner" id="banner" role="region" aria-label="Aviso de cookies" hidden><div class="wrap">
+<div><h2>Cookies en Servibar</h2><p>Usamos cookies técnicas necesarias y, solo si las aceptas, cookies analíticas propias (Matomo) para medir las visitas. <a href="cookies.html">Política de cookies</a>.</p></div>
+<div class="btns"><button type="button" class="btn-cookie" id="aceptar">Aceptar todas</button><button type="button" class="btn-cookie" id="rechazar">Rechazar todas</button><button type="button" class="btn-cookie" id="configurar">Configurar</button></div>
+</div></div>
+<dialog id="modal" aria-labelledby="modal-t"><form method="dialog">
+<h2 id="modal-t">Configurar cookies</h2>
+<div class="opt"><label for="chk-tecnicas">Técnicas</label><p>Sesión, seguridad y recuerdo de tu elección. Siempre activas.</p><input type="checkbox" id="chk-tecnicas" checked disabled></div>
+<div class="opt"><label for="chk-analiticas">Analíticas</label><p>Miden el uso de la web. Desactivadas salvo que las actives.</p><input type="checkbox" id="chk-analiticas"></div>
+<div class="btns"><button type="button" id="guardar">Guardar elección</button></div>
+</form></dialog>
+<script src="js/consentimiento.js"></script>
+</body>
+</html>

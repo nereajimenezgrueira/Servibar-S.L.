@@ -1,1 +1,38 @@
-# Servibar-S.L.
+# Servibar · RGPD y LSSI en nuestra empresa
+
+**Web publicada:** https://nereajimenezgrueira.github.io/servibar/
+
+Informática para bares y locales de hostelería. Empresa y datos ficticios (ASIR2).
+
+## Equipo y responsables
+
+| Bloque | Responsable |
+|---|---|
+| A. Empresa y figuras | Pendiente |
+| B. Registro y datos | Pendiente |
+| C. Aviso legal | Pendiente |
+| D. Privacidad | Pendiente |
+| E. Cookies | Pendiente |
+| F. Formulario | Pendiente |
+| G. Derechos | Pendiente |
+| H. Seguridad | Pendiente |
+| I. Autoauditoría | Pendiente |
+
+Integrantes: Diego Collado, Nerea Jiménez, Bosco Pérez y Héctor Morán.
+
+## Índice
+
+- [A. Empresa y figuras](docs/A_empresa_y_figuras.md)
+- [B. Registro de actividades de tratamiento](docs/B_registro_tratamientos.md)
+- [C. Textos legales](docs/C_textos_legales.md)
+- [Anexo F. Formularios: campos y código HTML](docs/F_formularios_codigo.md)
+- [D. Política de privacidad](docs/D_privacidad.md)
+- [E. Cookies: política y banner](docs/E_cookies.md)
+- [F. Formulario de contacto](docs/F_formulario_contacto.md)
+- [G. Ejercicio de derechos](docs/G_ejercicio_derechos.md)
+- [H. Seguridad y normas de gestión](docs/H_seguridad.md)
+- [I. Autoauditoría](docs/I_autoauditoria.md)
+
+## Web
+
+[Portada](index.html) · [Aviso legal](aviso-legal.html) · [Privacidad](privacidad.html) · [Cookies](cookies.html)
