@@ -1,6 +1,6 @@
 # Servibar · RGPD y LSSI en nuestra empresa
 
-**Web publicada:** https://nereajimenezgrueira.github.io/servibar/
+**Web publicada:** https://nereajimenezgrueira.github.io/Servibar-S.L./
 
 Informática para bares y locales de hostelería. Empresa y datos ficticios (ASIR2).
 
